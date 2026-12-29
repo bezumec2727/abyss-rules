@@ -16,11 +16,11 @@ body {
     color: var(--text);
     font-size: 1rem;
     line-height: 1.6;
-    font: "PT Sans", sans-serif;
+    font-family: "PT Sans", sans-serif;
 }
 
 h1, h2, h3 {
-    font: "Anonymous Pro", monospace;
+    font-family: "Anonymous Pro", monospace;
 }
 
 main {
@@ -33,6 +33,7 @@ nav ul {
     list-style: none;
     margin: 0px;
     overflow-x: auto;
+    padding: 0;
 }
 
 nav a {
@@ -50,7 +51,7 @@ nav a {
 
 details {
     background-color: var(--mutted);
-    border: 1px;
+    border: 1px solid;
     border-color: #0000007a;
 }
 
@@ -62,6 +63,69 @@ summary {
     cursor: pointer;
     hyphens: auto;
     overflow-wrap: anywhere;
+    align-items: center;
 }
 
+.tag { white-space: nowrap; flex-shrink: 0; }
+
 details[open] { grid-column: 1 / -1; }
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #1e2026;
+}
+
+h1 {
+    margin: 0;
+    padding: 12px 16px 0;
+    font-size: 1.75rem;
+}
+
+section {
+    scroll-margin-top: 120px;
+}
+
+.eyes {
+    height: 80px;
+    background-image: url("img/eyes.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.divider {
+    height: 70px;
+    margin: 24px 0;
+    border: 0;
+    background-image: url("img/divider.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #7a8194;
+}
+
+aside {
+    padding: 16px;
+    border: 1px solid #1e2026;
+    background-color: var(--mutted);
+}
+
+footer {
+    padding: 16px;
+}
+
+footer a {
+    color: var(--bone);
+}
